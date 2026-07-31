@@ -229,19 +229,17 @@
   }
   .stat p{color:var(--text-muted);font-size:0.92rem;margin-top:6px;}
 
-  /* ---------- Testimonials ---------- */
-  .t-card{}
-  .t-stars{color:var(--gold);margin-bottom:14px;font-size:0.9rem;}
-  .t-card p.quote{font-size:0.95rem;color:var(--text);margin-bottom:18px;font-style:italic;}
-  .t-author{display:flex;align-items:center;gap:12px;}
-  .t-avatar{
-    width:40px;height:40px;border-radius:50%;
-    background:linear-gradient(135deg,var(--gold-light),var(--gold));
-    display:flex;align-items:center;justify-content:center;
-    color:#0A0E27;font-weight:800;font-size:0.95rem;
+  /* ---------- Fact cards ---------- */
+  .fact-card p strong{color:var(--text);font-weight:600;}
+  .fact-source{
+    display:flex;align-items:flex-start;gap:12px;
+    margin-top:28px;padding:18px 22px;
+    background:var(--navy-800);
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    font-size:0.85rem;color:var(--text-muted);
   }
-  .t-author .name{font-weight:700;font-size:0.9rem;}
-  .t-author .role{font-size:0.8rem;color:var(--text-muted);}
+  .fact-source i{color:var(--gold);margin-top:3px;}
 
   /* ---------- Final CTA ---------- */
   .cta-banner{
@@ -337,7 +335,7 @@
       <a href="#переваги">Переваги</a>
       <a href="#рахунки">Рахунки</a>
       <a href="#платформи">Платформи</a>
-      <a href="#відгуки">Відгуки</a>
+      <a href="#відгуки">Факти</a>
     </nav>
     <a class="btn btn-primary" href="https://my28.roboforex.org/en/?a=cnwq" target="_blank" rel="noopener sponsored">
       <i class="fa-solid fa-arrow-up-right-from-square"></i> На сайт брокера
@@ -368,7 +366,7 @@
     <div class="trust-bar">
       <span><i class="fa-solid fa-layer-group"></i>12 000+ інструментів</span>
       <span><i class="fa-solid fa-coins"></i>Мінімальний депозит від $10</span>
-      <span><i class="fa-solid fa-users"></i>1 000 000+ клієнтів</span>
+      <span><i class="fa-solid fa-calendar-check"></i>На ринку з 2009 року</span>
       <span><i class="fa-solid fa-award"></i>Most Trusted Broker — Finance Magnates Awards 2025</span>
     </div>
   </div>
@@ -541,52 +539,51 @@
   </div>
 </section>
 
-<!-- 6. СОЦІАЛЬНИЙ ДОКАЗ -->
+<!-- 6. ПЕРЕВІРЕНІ ФАКТИ -->
 <section id="відгуки">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow">RoboForex у цифрах</span>
-      <h2>Брокер, якому довіряють</h2>
+      <span class="eyebrow">Перевірені факти</span>
+      <h2>Що відомо про брокера</h2>
+      <p>Дані взяті з офіційних матеріалів RoboForex станом на липень 2026 року. Перед відкриттям рахунку перевіряйте актуальність на сайті брокера.</p>
     </div>
+
     <div class="stats">
       <div class="stat reveal">
         <h3><span class="counter" data-target="2009" data-suffix="">0</span></h3>
-        <p>Рік заснування</p>
-      </div>
-      <div class="stat reveal">
-        <h3><span class="counter" data-target="1000000" data-suffix="+">0</span></h3>
-        <p>Клієнтів по всьому світу</p>
+        <p>Рік заснування — 17 років на ринку</p>
       </div>
       <div class="stat reveal">
         <h3><span class="counter" data-target="12000" data-suffix="+">0</span></h3>
         <p>Торгових інструментів</p>
       </div>
+      <div class="stat reveal">
+        <h3>1:2000</h3>
+        <p>Максимальне плече — на Pro і ProCent</p>
+      </div>
     </div>
+
     <div class="grid grid-3">
-      <div class="card t-card reveal">
-        <div class="t-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-        <p class="quote">«Зручна платформа і швидка підтримка — реєстрація зайняла кілька хвилин, все зрозуміло навіть новачку».</p>
-        <div class="t-author">
-          <div class="t-avatar">О</div>
-          <div><div class="name">Олександр, Київ</div><div class="role">Трейдер</div></div>
-        </div>
+      <div class="card fact-card reveal">
+        <div class="icon"><i class="fa-solid fa-trophy"></i></div>
+        <h3>Галузеві нагороди</h3>
+        <p><strong>Most Trusted Broker 2025</strong> — Finance Magnates. <strong>Best Copy Trading Platform 2025</strong> — Global Brands Magazine. <strong>Best CFD Broker for Automated Trading 2025</strong> — FXEmpire.</p>
       </div>
-      <div class="card t-card reveal">
-        <div class="t-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-        <p class="quote">«Подобається, що можна почати з невеликого депозиту й спокійно розібратися з платформою на практиці».</p>
-        <div class="t-author">
-          <div class="t-avatar">М</div>
-          <div><div class="name">Марина, Львів</div><div class="role">Трейдерка</div></div>
-        </div>
+      <div class="card fact-card reveal">
+        <div class="icon"><i class="fa-solid fa-money-bill-transfer"></i></div>
+        <h3>Комісії та спреди</h3>
+        <p>Введення й виведення коштів — <strong>0% комісії брокера</strong>, зарахування миттєве. Спреди — <strong>від 0 пунктів</strong> на рахунках ECN і Prime.</p>
       </div>
-      <div class="card t-card reveal">
-        <div class="t-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
-        <p class="quote">«Великий вибір інструментів і звичний MetaTrader — легко перейшов з іншого брокера».</p>
-        <div class="t-author">
-          <div class="t-avatar">Д</div>
-          <div><div class="name">Дмитро, Одеса</div><div class="role">Трейдер</div></div>
-        </div>
+      <div class="card fact-card reveal">
+        <div class="icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+        <h3>Обмеження за країнами</h3>
+        <p>Брокер <strong>не обслуговує</strong> клієнтів з ЄС/ЄЕЗ і Великої Британії, а також не працює на території США, Канади, Японії, Австралії, росії, Туреччини та низки інших країн.</p>
       </div>
+    </div>
+
+    <div class="fact-source reveal">
+      <i class="fa-solid fa-circle-info"></i>
+      <span>Джерело: офіційний сайт RoboForex (roboforex.com) та застереження про ризики брокера. Ми не публікуємо відгуків користувачів, доки не маємо змоги їх підтвердити.</span>
     </div>
   </div>
 </section>
